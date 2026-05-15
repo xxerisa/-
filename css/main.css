@@ -1,0 +1,33 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Advent+Pro:wght@400;500;600;700&display=swap');
+
+/* Обнуление стилей браузера */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+/* Убираем полосу прокрутки */
+html, body {
+    height: 100%; /* Устанавливаем полную высоту */
+    overflow-x: hidden;
+    scrollbar-width: none; /* Firefox */
+}
+
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+body {
+    
+    font-family: 'Advent Pro', sans-serif;
+    background-color: #FFF1EB;
+    box-sizing: border-box;
+}
+
+/* header{
+  margin-bottom: 100px;
+} */
+

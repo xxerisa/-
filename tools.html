@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg" sizes="100x100" href="img/logo_notext.svg">
+  <title>Главная страница</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/tools.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">
+        <a href="home.html"><img src="img/logo_purpl.svg" alt=""></a>
+    </div>
+      <button class="burger-menu" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <ul class="nav-menu">
+      <li><a href="recommendations.html">Рекомендации</a></li>
+      <li><a href="#">Чек-листы</a></li>
+      <li><a href="tools.html">Инструменты</a></li>
+      <li><a href="test.html">Тест</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== ИНСТРУМЕНТЫ SECTION ========== -->
+  <section class="tools-section">
+    <h2 class="tools-title">ЧТО ТАКОЕ ИНСТРУМЕНТЫ?</h2>
+    <div class="tools-description">
+      <p>Инструменты безопасности — это твои цифровые помощники.</p>
+      <p>Они не дают взламывать аккаунт, даже если ты случайно перешёл по плохой ссылке.
+        Менеджер паролей запоминает за тебя сложные пароли, двухфакторная аутентификация ставит второй замок на дверь, 
+        а настройки приватности прячут лишнее от посторонних. Включи их один раз — и забудь о взломах.</p>
+
+    </div>
+
+    <h3 class="tools-types-title">КАКИЕ БЫВАЮТ ИНСТРУМЕНТЫ</h3>
+
+    <div class="tools-grid">
+      <div class="tool-card tool-card-orange">
+        <h3>Генератор паролей</h3>
+      </div>
+      <div class="tool-card tool-card-purple">
+        <h3>Аутентификатор</h3>
+      </div>
+      <div class="tool-card tool-card-orange">
+        <h3>Антифишинг</h3>
+      </div>
+      <div class="tool-card tool-card-purple">
+        <h3>Настройки конфиденциальности</h3>
+      </div>
+      <div class="tool-card tool-card-orange">
+        <h3>Проверки активных сессий</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PASSWORD CHECKER WITH GREEN BACKGROUND ========== -->
+  <section class="password-checker-section">
+    <div class="green-wave-background">
+      <img src="img/Vector 15.svg" alt="Зелёный фон">
+    </div>
+    
+    <div class="password-checker-container">
+      <h3 class="password-checker-title">ПРОВЕРЬ СВОЙ ПАРОЛЬ</h3>
+      
+      <div class="password-input-wrapper">
+        <input type="password" class="password-input" placeholder="Введи свой пароль...">
+        <button class="password-toggle" id="passwordToggle">
+          <img src="img/eye.svg" width="30" alt="Показать пароль"  id="eyeOpen"  class="eye-icon">
+          <img src="img/eye_close.svg" alt="Скрыть пароль" width="30" id="eyeClosed" class="eye-icon" style="display: none;">
+        </button>
+      </div>
+      
+      <div class="password-strength">
+        <div class="strength-bar"></div>
+        <div class="strength-bar"></div>
+        <div class="strength-bar"></div>
+        <div class="strength-bar"></div>
+      </div>
+      
+      <div class="strength-labels">
+        <span>Слабый</span>
+        <span>Сильный</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== QUIZ SECTION WITH PURPLE BACKGROUND ========== -->
+  <section class="quiz-section">
+    <div class="purple-background">
+      <img src="img/star_purpl.svg" alt="Фиолетовый фон">
+    </div>
+    
+    <div class="quiz-content">
+      <h2 class="quiz-title">ПРОВЕРЬ СВОИ ЗНАНИЯ!</h2>
+      <a href="#" class="quiz-button">ПРОЙДИ ТЕСТ</a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

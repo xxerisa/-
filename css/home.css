@@ -1,0 +1,632 @@
+/* header{
+  margin-bottom: 100px;
+} */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 55px;
+  background-color: #7260f9;
+  z-index: 1000;
+  height: 70px; 
+}
+
+.logo img {
+    width: 200px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 54px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #3c28d8;
+}
+/* Бургер-кнопка (скрыта на больших экранах) */
+.burger-menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+}
+
+.burger-menu span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.content {
+  padding-top: 100px;
+  padding-left: 55px;
+  padding-right: 55px;
+  height: 2000px;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 55px 100px;
+  overflow: visible;
+  min-height: 100vh;
+}
+
+.hero-wave {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+}
+.hero-wave img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+  max-width: 800px;
+}
+
+.hero-content h1 {
+  font-size: 70px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.hero-content p {
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* ========== CONTENT BLOCK (3 CARDS) ========== */
+.content-block {
+  padding: 100px 55px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.block-title {
+  text-align: center;
+  font-size: 75px;
+  font-weight: 700;
+  color: #393939;
+  margin-bottom: 80px;
+}
+
+.cards-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 270px;
+  height: 270px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.card-purple {
+  background-color: #7360F9;
+}
+
+.card-green {
+  background-color: #ADC833;
+}
+
+.card-orange {
+  background-color: #DE5D33;
+}
+
+.card-content h3 {
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* ========== FULL WIDTH BLOCK ========== */
+.full-width-block {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 100px 55px;
+}
+
+.full-width-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  opacity: 0.12;
+}
+
+.full-width-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.full-width-content h2 {
+  color: #EF6A3F;
+  font-size: 56px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.full-width-content p {
+  color: #393939;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* ========== ABOUT US SECTION ========== */
+.about-us-section {
+  padding: 80px 55px;
+  display: flex;
+  justify-content: center;
+}
+
+.section-title {
+  font-size: 56px;
+  font-weight: 600;
+  color: #7260f9;
+  margin-bottom: 80px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px 200px;
+  justify-content: space-between;
+  
+}
+
+.team-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.team-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+}
+
+.team-info h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.team-info p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #666;
+  margin: 0;
+}
+
+/* ========== FOOTER HERO ========== */
+.footer-hero {
+  width: 100%;
+  position: relative;
+  overflow: visible; /* ИЗМЕНЕНО: hidden → visible */
+  padding: 0;
+  margin: 0;
+}
+
+.footer-wave img,
+.footer-hero-image {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* ========== АДАПТИВНОСТЬ ========== */
+
+/* Планшеты (1024px и меньше) */
+@media (max-width: 1024px) {
+
+  
+  .navbar {
+    padding: 0 30px;
+  }
+  
+  .hero-content h1 {
+    font-size: 48px;
+  }
+  
+  .hero-content p {
+    font-size: 24px;
+  }
+  
+  .content-block {
+    padding: 80px 30px;
+  }
+  
+  .block-title {
+    font-size: 44px;
+  }
+  
+  .cards-grid {
+    gap: 30px;
+  }
+  
+  .card {
+    width: 280px;
+  }
+  
+  .full-width-block {
+    padding: 80px 30px;
+  }
+  
+  .full-width-content h2 {
+    font-size: 36px;
+  }
+  
+  .full-width-content p {
+    font-size: 23px;
+  }
+  
+  .about-us-section {
+    padding: 80px 30px;
+  }
+  
+  .section-title {
+    font-size: 36px;
+  }
+  
+  .team-grid {
+    gap: 40px 80px;
+  }
+}
+
+/* Бургер-меню (900px и меньше) */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 20px;
+    height: 60px;
+  }
+  
+  .logo img {
+    width: 120px;
+  }
+  
+  .nav-menu {
+    position: fixed;
+    top: 60px;
+    right: -100%;
+    width: 280px;
+    height: calc(100vh - 60px);
+    background-color: #ffffff;
+    flex-direction: column;
+    gap: 0;
+    padding: 20px 0;
+    transition: right 0.3s ease;
+    overflow-y: auto;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .nav-menu.active {
+    right: 0;
+  }
+  
+  .nav-menu li {
+    width: 100%;
+  }
+  
+  .nav-menu a {
+    display: block;
+    padding: 15px 30px;
+    font-size: 18px;
+    color: #333;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  
+  .nav-menu a:hover {
+    background-color: #f8f9fa;
+    color: #7260f9;
+  }
+  
+  .burger-menu {
+    display: flex;
+  }
+  
+  .burger-menu.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+  
+  .burger-menu.active span:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .burger-menu.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+  
+  .hero-wave {
+    height: 300px;
+  }
+  
+  .hero {
+    padding: 100px 20px 60px;
+    min-height: auto;
+  }
+  
+  .hero-content h1 {
+    font-size: 36px;
+  }
+  
+  .hero-content p {
+    font-size: 18px;
+  }
+  
+  .content {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 80px;
+  }
+  
+  .content-block {
+    padding: 60px 20px;
+  }
+  
+  .block-title {
+    font-size: 36px;
+    margin-bottom: 50px;
+  }
+  
+  .cards-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .card {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    min-height: 150px;
+  }
+  
+  .card-content h3 {
+    font-size: 24px;
+  }
+  
+  .full-width-block {
+    padding: 60px 20px;
+    min-height: auto;
+  }
+  
+  .full-width-content h2 {
+    font-size: 28px;
+  }
+  
+  .full-width-content p {
+    font-size: 20px;
+    text-align: left;
+  }
+  
+  .about-us-section {
+    padding: 60px 20px;
+  }
+  
+  .section-title {
+    font-size: 32px;
+    margin-bottom: 50px;
+  }
+  
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .team-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .team-info h3 {
+    font-size: 20px;
+  }
+  
+  .team-info p {
+    font-size: 16px;
+  }
+  
+  .footer-hero {
+    height: auto;
+    min-height: 80px;
+  }
+}
+
+/* Маленькие мобильные устройства (480px и меньше) */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 15px;
+    height: 55px;
+  }
+  
+  .logo img {
+    width: 90px;
+  }
+  
+  .nav-menu {
+    width: 100%;
+  }
+  
+  .burger-menu.active {
+    right: 15px;
+    top: 16px;
+  }
+  
+  .burger-menu {
+    width: 26px;
+    height: 20px;
+  }
+  
+  .burger-menu span {
+    height: 2.5px;
+  }
+  
+  .hero-wave {
+    height: 300px;
+  }
+  
+  .hero {
+    padding: 90px 15px 40px;
+  }
+  
+  .hero-content h1 {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+  
+  .hero-content p {
+    font-size: 16px;
+  }
+  
+  .content {
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 75px;
+  }
+  
+  .content-block {
+    padding: 40px 15px;
+  }
+  
+  .block-title {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+  
+  .card {
+    padding: 20px;
+  }
+  
+  .card-content h3 {
+    font-size: 20px;
+  }
+  
+  .full-width-block {
+    padding: 40px 15px;
+  }
+  
+  .full-width-content h2 {
+    font-size: 24px;
+  }
+  
+  .full-width-content p {
+    font-size: 16px;
+  }
+  
+  .about-us-section {
+    padding: 40px 15px;
+  }
+  
+  .section-title {
+    font-size: 26px;
+    margin-bottom: 40px;
+  }
+  
+  .team-info h3 {
+    font-size: 18px;
+  }
+  
+  .team-info p {
+    font-size: 14px;
+  }
+}
+
+/* Очень маленькие экраны (360px и меньше) */
+@media (max-width: 360px) {
+  .hero-wave {
+    height: 300px;
+  }
+  
+  .hero-content h1 {
+    font-size: 24px;
+  }
+  
+  .hero-content p {
+    font-size: 14px;
+  }
+  
+  .block-title {
+    font-size: 24px;
+  }
+  
+  .full-width-content h2 {
+    font-size: 20px;
+  }
+  
+  .section-title {
+    font-size: 22px;
+  }
+}

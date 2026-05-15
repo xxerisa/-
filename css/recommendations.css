@@ -1,0 +1,582 @@
+/* header{
+  margin-bottom: 100px;
+} */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 55px;
+  background-color: #7260f9;
+  z-index: 1000;
+  height: 70px; 
+}
+
+.logo img {
+    width: 200px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 54px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #3c28d8;
+}
+/* Бургер-кнопка (скрыта на больших экранах) */
+.burger-menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+}
+
+.burger-menu span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.content {
+  padding-top: 100px;
+  padding-left: 55px;
+  padding-right: 55px;
+  height: 2000px;
+}
+
+
+/* ========== ОШИБКИ ПОЛЬЗОВАТЕЛЕЙ ========== */
+.sb-errors-section {
+  margin-top: 50px;
+  padding: 100px 55px 80px;
+}
+
+.sb-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sb-section-title {
+  font-size: 60px;
+  font-weight: 700;
+  color: #7360F9;
+  margin-bottom: 40px;
+  line-height: 1.2;
+}
+
+.sb-errors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sb-error-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.sb-error-number {
+  flex-shrink: 0;
+  width: 47px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #393939;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.sb-error-text p {
+  font-size: 24px;
+  font-weight: 500;
+  color: #393939;
+  line-height: 1.6;
+}
+
+/* ========== РЕКОМЕНДАЦИИ (ЗЕЁНЫЙ БЛОК) ========== */
+.sb-recommendations-hero {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  background-color: #97C748;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 55px;
+  overflow: visible; /* ИЗМЕНЕНО: hidden → visible */
+}
+
+.sb-hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 80px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.sb-folders-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Контейнер для папки и контента */
+.sb-folder-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.sb-folder-icon {
+  width: 250px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.sb-folder-icon:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+/* Стили для текста папки */
+.sb-folder-content {
+  position: absolute;
+  bottom: -140px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-10px);
+  width: 320px;
+  padding: 25px 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease;
+  z-index: 10;
+  text-align: left;
+}
+
+/* Стрелочка для tooltip */
+.sb-folder-content::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 10px solid #ffffff;
+}
+
+/* Состояние при открытии */
+.sb-folder-item.active .sb-folder-content {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Подсказка "нажми" */
+.sb-folder-item::after {
+  content: '';
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.8);
+  animation: pulse 2s infinite;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.sb-folder-item:hover::after {
+  opacity: 1;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: translateX(-50%) scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateX(-50%) scale(1.3);
+    opacity: 0.4;
+  }
+}
+
+/* Заголовок в папке */
+.sb-folder-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #393939;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+/* Текст в папке */
+.sb-folder-content p {
+  font-size: 14px;
+  font-weight: 400;
+  color: #666;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.sb-folder-icon:hover {
+  transform: scale(1.05);
+}
+
+.sb-folder-icon:nth-child(1) {
+  z-index: 1;
+  margin-bottom: -30px;
+}
+
+.sb-folder-icon:nth-child(2) {
+  z-index: 2;
+  margin-bottom: -30px;
+}
+
+.sb-folder-icon:nth-child(3) {
+  z-index: 3;
+  margin-bottom: -30px;
+}
+
+.sb-folder-icon:nth-child(4) {
+  z-index: 4;
+}
+
+.sb-why-important-section{
+    padding: 100px 50px;
+}
+.sb-container p{
+    color: #393939;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* ========== АДАПТИВНОСТЬ ========== */
+
+/* Планшеты (1024px и меньше) */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 0 30px;
+  }
+  
+  .sb-section-title {
+    font-size: 44px;
+  }
+  
+  .sb-errors-section {
+    padding: 80px 30px 60px;
+  }
+  
+  .sb-error-text p {
+    font-size: 24px;
+  }
+  
+  .sb-recommendations-hero {
+    padding: 60px 30px;
+    min-height: 400px;
+  }
+  
+  .sb-hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 60px;
+  }
+  
+  .sb-folder-icon {
+    width: 200px;
+  }
+  
+  .sb-why-important-section {
+    padding: 80px 30px;
+  }
+  
+  .sb-why-important-section .sb-container p {
+    font-size: 24px;
+  }
+}
+
+/* Бургер-меню (900px и меньше) */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 20px;
+    height: 60px;
+  }
+  
+  .logo img {
+    width: 120px;
+  }
+  
+  .nav-menu {
+    position: fixed;
+    top: 60px;
+    right: -100%;
+    width: 280px;
+    height: calc(100vh - 60px);
+    background-color: #ffffff;
+    flex-direction: column;
+    gap: 0;
+    padding: 20px 0;
+    transition: right 0.3s ease;
+    overflow-y: auto;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .nav-menu.active {
+    right: 0;
+  }
+  
+  .nav-menu li {
+    width: 100%;
+  }
+  
+  .nav-menu a {
+    display: block;
+    padding: 15px 30px;
+    font-size: 18px;
+    color: #333;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  
+  .nav-menu a:hover {
+    background-color: #f8f9fa;
+    color: #7260f9;
+  }
+  
+  .burger-menu {
+    display: flex;
+  }
+  
+  .burger-menu.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+  
+  .burger-menu.active span:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .burger-menu.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+  
+  .content {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 80px;
+  }
+  
+  .sb-errors-section {
+    padding: 60px 20px 50px;
+  }
+  
+  .sb-section-title {
+    font-size: 36px;
+    margin-bottom: 30px;
+  }
+  
+  .sb-error-item {
+    gap: 15px;
+  }
+  
+  .sb-error-number {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+  
+  .sb-error-text p {
+    font-size: 18px;
+  }
+  
+  .sb-recommendations-hero {
+    padding: 50px 20px;
+    min-height: 350px;
+  }
+  
+  .sb-hero-content h1 {
+    font-size: 32px;
+    margin-bottom: 50px;
+  }
+  
+  .sb-folder-icon {
+    width: 180px;
+  }
+  
+  .sb-folder-icon:nth-child(1) {
+    margin-bottom: -20px;
+  }
+  
+  .sb-folder-icon:nth-child(2) {
+    margin-bottom: -20px;
+  }
+  
+  .sb-folder-icon:nth-child(3) {
+    margin-bottom: -20px;
+  }
+  
+  .sb-why-important-section {
+    padding: 60px 20px;
+  }
+  
+  .sb-why-important-section .sb-container p {
+    font-size: 18px;
+    text-align: left;
+  }
+}
+
+/* Маленькие мобильные устройства (480px и меньше) */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 15px;
+    height: 55px;
+  }
+  
+  .logo img {
+    width: 90px;
+  }
+  
+  .nav-menu {
+    width: 100%;
+  }
+  
+  .burger-menu.active {
+    right: 15px;
+    top: 16px;
+  }
+  
+  .burger-menu {
+    width: 26px;
+    height: 20px;
+  }
+  
+  .burger-menu span {
+    height: 2.5px;
+  }
+  
+  .content {
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 75px;
+  }
+  
+  .sb-errors-section {
+    padding: 50px 15px 40px;
+  }
+  
+  .sb-section-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+  
+  .sb-error-item {
+    gap: 12px;
+  }
+  
+  .sb-error-number {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+  
+  .sb-error-text p {
+    font-size: 16px;
+  }
+  
+  .sb-recommendations-hero {
+    padding: 40px 15px;
+    min-height: 300px;
+  }
+  
+  .sb-hero-content h1 {
+    font-size: 26px;
+    margin-bottom: 40px;
+  }
+  
+  .sb-folder-icon {
+    width: 140px;
+  }
+  
+  .sb-folder-icon:nth-child(1) {
+    margin-bottom: -15px;
+  }
+  
+  .sb-folder-icon:nth-child(2) {
+    margin-bottom: -15px;
+  }
+  
+  .sb-folder-icon:nth-child(3) {
+    margin-bottom: -15px;
+  }
+  
+  .sb-why-important-section {
+    padding: 40px 15px;
+  }
+  
+  .sb-why-important-section .sb-container p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+}
+
+/* Очень маленькие экраны (360px и меньше) */
+@media (max-width: 360px) {
+  .sb-section-title {
+    font-size: 24px;
+  }
+  
+  .sb-hero-content h1 {
+    font-size: 22px;
+  }
+  
+  .sb-folder-icon {
+    width: 120px;
+  }
+  
+  .sb-why-important-section .sb-container p {
+    font-size: 14px;
+  }
+}
