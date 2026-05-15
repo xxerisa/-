@@ -70,7 +70,6 @@
   align-items: center;
   justify-content: center;
   padding: 100px 55px;
-  background-color: #FFF9F5;
 }
 
 .test-content {
@@ -308,4 +307,112 @@
   .next-button {
     text-align: center;
   }
+}
+
+/* ========== DYNAMIC TEST STYLES ========== */
+.answers-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.answer-btn {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+  border: 2px solid #e0e0e0;
+  font-size: 20px;
+  color: #393939;
+  text-align: left;
+}
+
+.answer-btn:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+  border-color: #7360F9;
+}
+
+.answer-btn.selected {
+  border-color: #7360F9;
+  background-color: #f8f6ff;
+}
+
+.question-progress {
+  font-size: 24px;
+  font-weight: 600;
+  color: #7360F9;
+  margin-bottom: 20px;
+}
+
+.next-btn {
+  display: inline-block;
+  padding: 18px 50px;
+  background-color: #7360F9;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.next-btn:hover {
+  background-color: #5a48d8;
+  transform: translateY(-3px);
+}
+
+/* Results styles */
+.results-title {
+  font-size: 44px;
+  font-weight: 700;
+  color: #393939;
+  margin-bottom: 20px;
+}
+
+.results-score {
+  font-size: 24px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.results-percentage {
+  font-size: 64px;
+  font-weight: 700;
+  color: #7360F9;
+  margin-bottom: 20px;
+}
+
+.results-message {
+  font-size: 22px;
+  color: #393939;
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 12px;
+  line-height: 1.5;
+}
+
+.restart-btn {
+  display: inline-block;
+  padding: 18px 50px;
+  background-color: #7360F9;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.restart-btn:hover {
+  background-color: #5a48d8;
+  transform: translateY(-3px);
 }
