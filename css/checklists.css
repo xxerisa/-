@@ -1,0 +1,172 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 55px;
+  background-color: #FFF1EB;
+  z-index: 1000;
+  height: 70px; 
+}
+
+.logo img {
+    width: 200px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 54px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #7360F9;
+  font-size: 28px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #3c28d8;
+}
+/* Бургер-кнопка (скрыта на больших экранах) */
+.burger-menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+}
+
+.burger-menu span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.content {
+  padding-top: 100px;
+  padding-left: 55px;
+  padding-right: 55px;
+  height: 2000px;
+}
+
+/* Декоративные линии на фоне */
+.background-lines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.line {
+    position: absolute;
+    border: 2px solid #C5B4E3;
+    border-radius: 50%;
+    opacity: 0.5;
+}
+
+.line-1 {
+    width: 400px;
+    height: 400px;
+    top: -100px;
+    left: -100px;
+}
+
+.line-2 {
+    width: 300px;
+    height: 300px;
+    bottom: 50px;
+    right: -50px;
+}
+
+/* Main content */
+main {
+    margin-top: 200px;
+    text-align: center;
+    padding: 80px 40px;
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    font-size: 72px;
+    color: #6B5BDD;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+}
+
+.checklists-container {
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    flex-wrap: wrap;
+}
+
+.checklist-card {
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.checklist-card:hover {
+    transform: scale(1.05);
+}
+
+.logo-placeholder {
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    color: white;
+    font-weight: bold;
+}
+
+.vk {
+    background: #0077FF;
+}
+
+.ok {
+    background: #F58220;
+}
+
+.checklist-card h2 {
+    font-size: 24px;
+    color: #333;
+}
+@media (max-width: 768px) {
+    main{
+        margin-top: 100px;
+    }
+    h1{
+        font-size: 48px;
+    }
+    .checklists-container {
+        gap: 40px;
+    }
+
+    .logo-placeholder {
+        width: 150px;
+        height: 150px;
+        font-size: 40px;
+    }
+}
