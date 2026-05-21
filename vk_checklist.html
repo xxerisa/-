@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg" sizes="100x100" href="img/logo_notext.svg">
+  <title>Чек-листы | ВК </title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/vk_checklists.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">
+        <a href="home.html"><img src="img/logo_purpl.svg" alt=""></a>
+    </div>
+      <button class="burger-menu" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <ul class="nav-menu">
+      <li><a href="recommendations.html">Рекомендации</a></li>
+      <li><a href="checklists.html">Чек-листы</a></li>
+      <li><a href="tools.html">Инструменты</a></li>
+      <li><a href="test.html">Тест</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <h1 class="main-title">ВКонтакте</h1>
+      <p class="subtitle">Гигантская экосистема, где опасны даже «друзья»</p>
+    </section>
+
+    <!-- Threats Section -->
+    <section class="threats-section">
+      <h2 class="section-title">Основные уязвимости</h2>
+      <div class="threats-grid">
+        <div class="threat-card">
+          <div class="threat-icon">🍪</div>
+          <h3>Куки-кражи</h3>
+          <p>Через подозрительные приложения</p>
+        </div>
+        <div class="threat-card">
+          <div class="threat-icon">🎣</div>
+          <h3>Фишинговые страницы</h3>
+          <p>Визуальная копия ВК для кражи паролей</p>
+        </div>
+        <div class="threat-card">
+          <div class="threat-icon">🎵</div>
+          <h3>Публичные плейлисты</h3>
+          <p>Скрытые трекеры в музыке</p>
+        </div>
+        <div class="threat-card">
+          <div class="threat-icon">🎮</div>
+          <h3>Старые приложения-игры</h3>
+          <p>Доступ к вашим документам</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checklist Section -->
+    <section class="checklist-section">
+      <h2 class="section-title">Чек-лист безопасности</h2>
+      
+      <div class="checklist-container">
+        <!-- Item 1 -->
+        <div class="checklist-item" data-step="1">
+          <div class="checklist-checkbox">
+            <input type="checkbox" id="check1">
+            <label for="check1"></label>
+          </div>
+          <div class="checklist-content">
+            <h3>Вход по QR</h3>
+            <p>Включен, пароль отключен для публичных Wi-Fi</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="checklist-item" data-step="2">
+          <div class="checklist-checkbox">
+            <input type="checkbox" id="check2">
+            <label for="check2"></label>
+          </div>
+          <div class="checklist-content">
+            <h3>Список приложений</h3>
+            <p>Удалены игры, которым давали доступ 5+ лет назад</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="checklist-item" data-step="3">
+          <div class="checklist-checkbox">
+            <input type="checkbox" id="check3">
+            <label for="check3"></label>
+          </div>
+          <div class="checklist-content">
+            <h3>Черновики сообщений</h3>
+            <p>Проверить: нет ли там фото паспорта/карт</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="checklist-item" data-step="4">
+          <div class="checklist-checkbox">
+            <input type="checkbox" id="check4">
+            <label for="check4"></label>
+          </div>
+          <div class="checklist-content">
+            <h3>Доверенные устройства</h3>
+            <p>Убраны все старые телефоны</p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="checklist-item" data-step="5">
+          <div class="checklist-checkbox">
+            <input type="checkbox" id="check5">
+            <label for="check5"></label>
+          </div>
+          <div class="checklist-content">
+            <h3>Закрытый профиль</h3>
+            <p>Если не публичная личность</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Progress Section -->
+    <section class="progress-section">
+      <div class="progress-container">
+        <h3>Прогресс проверки</h3>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <p class="progress-text"><span id="completedCount">0</span> из <span id="totalCount">5</span> выполнено</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+<script src="js/test.js"></script>
+</body>
+</html>

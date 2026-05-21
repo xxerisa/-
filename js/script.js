@@ -190,3 +190,86 @@ document.addEventListener('DOMContentLoaded', function() {
     else if (strength >= 4) strengthText.classList.add('strong');
   }
 });
+
+// Вк чеклисты
+document.addEventListener('DOMContentLoaded', () => {
+  const checklistItems = document.querySelectorAll('.checklist-item');
+  const checkboxes = document.querySelectorAll('.checklist-checkbox input');
+  const progressFill = document.getElementById('progressFill');
+  const completedCount = document.getElementById('completedCount');
+  const totalCount = document.getElementById('totalCount');
+  const startButton = document.getElementById('startButton');
+
+  // Устанавливаем общее количество
+  totalCount.textContent = checkboxes.length;
+
+  // Обновляем прогресс при изменении чекбоксов
+  function updateProgress() {
+    const completed = Array.from(checkboxes).filter(cb => cb.checked).length;
+    const percentage = (completed / checkboxes.length) * 100;
+    
+    progressFill.style.width = percentage + '%';
+    completedCount.textContent = completed;
+    
+    // Меняем цвет прогресс-бара в зависимости от заполненности
+    if (percentage === 100) {
+      progressFill.style.background = 'linear-gradient(90deg, #4CAF50 0%, #8BC34A 100%)';
+    } else if (percentage >= 50) {
+      progressFill.style.background = 'linear-gradient(90deg, #FF9800 0%, #FFC107 100%)';
+    } else {
+      progressFill.style.background = 'linear-gradient(90deg, #7360F9 0%, #5B6EE1 100%)';
+    }
+  }
+
+  // Добавляем обработчики событий для всех чекбоксов
+  checkboxes.forEach((checkbox, index) => {
+    checkbox.addEventListener('change', () => {
+      const item = checklistItems[index];
+      
+      if (checkbox.checked) {
+        item.classList.add('completed');
+      } else {
+        item.classList.remove('completed');
+      }
+      
+      updateProgress();
+      
+      // Сохраняем состояние в localStorage
+      saveChecklistState();
+    });
+  });
+
+  // Клик по элементу чек-листа переключает чекбокс
+  checklistItems.forEach((item, index) => {
+    item.addEventListener('click', (e) => {
+      if (!e.target.closest('input')) {
+        checkboxes[index].checked = !checkboxes[index].checked;
+        checkboxes[index].dispatchEvent(new Event('change'));
+      }
+    });
+  });
+
+  // Сохранение состояния в localStorage
+  function saveChecklistState() {
+    const state = Array.from(checkboxes).map(cb => cb.checked);
+    localStorage.setItem('vkChecklistState', JSON.stringify(state));
+  }
+
+  // Загрузка сохраненного состояния
+  function loadChecklistState() {
+    const saved = localStorage.getItem('vkChecklistState');
+    if (saved) {
+      const state = JSON.parse(saved);
+      state.forEach((checked, index) => {
+        if (checkboxes[index]) {
+          checkboxes[index].checked = checked;
+        }
+      });
+      updateProgress();
+    }
+  }
+
+
+  // Инициализация при загрузке
+  loadChecklistState();
+});

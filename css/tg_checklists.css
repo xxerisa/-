@@ -1,0 +1,446 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 55px;
+  background-color: #FFF1EB;
+  z-index: 1000;
+  height: 70px; 
+}
+
+.logo img {
+    width: 200px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 54px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #7360F9;
+  font-size: 28px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #3c28d8;
+}
+/* Бургер-кнопка (скрыта на больших экранах) */
+.burger-menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+}
+
+.burger-menu span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+main {
+  padding-top: 100px;
+  padding-bottom: 60px;
+  position: relative;
+  z-index: 1;
+}
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 40px 20px 60px;
+}
+
+.main-title {
+  font-size: 56px;
+  font-weight: 700;
+  color: #24A1DE;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 22px;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 36px;
+  color: #6B5BDD;
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+/* Threats Section */
+.threats-section {
+  padding: 20px;
+  margin-bottom: 60px;
+}
+
+.threats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.threat-card {
+  background: white;
+  border-radius: 16px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 20px rgba(36, 161, 222, 0.15);
+  border: 2px solid #24A1DE;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.threat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(36, 161, 222, 0.25);
+}
+
+.threat-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.threat-card h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.threat-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Checklist Section */
+.checklist-section {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.checklist-container {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(36, 161, 222, 0.15);
+  border: 2px solid #24A1DE;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.checklist-item:last-child {
+  border-bottom: none;
+}
+
+.checklist-item:hover {
+  background-color: #f0f9ff;
+  border-radius: 12px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-left: -10px;
+  margin-right: -10px;
+}
+
+.checklist-checkbox {
+  position: relative;
+  min-width: 28px;
+  height: 28px;
+  margin-top: 3px;
+}
+
+.checklist-checkbox input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+.checklist-checkbox label {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border: 2px solid #24A1DE;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.checklist-checkbox input:checked + label {
+  background: #24A1DE;
+  border-color: #24A1DE;
+}
+
+.checklist-checkbox label::after {
+  content: '';
+  position: absolute;
+  display: none;
+  left: 9px;
+  top: 5px;
+  width: 6px;
+  height: 12px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.checklist-checkbox input:checked + label::after {
+  display: block;
+}
+
+.checklist-content {
+  flex: 1;
+}
+
+.checklist-content h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.checklist-content p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Progress Section */
+.progress-section {
+  padding: 20px;
+  margin: 40px auto;
+  max-width: 600px;
+}
+
+.progress-container {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(36, 161, 222, 0.15);
+  border: 2px solid #24A1DE;
+  text-align: center;
+}
+
+.progress-container h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #24A1DE 0%, #4FC3F7 100%);
+  border-radius: 6px;
+  transition: width 0.5s ease;
+}
+
+.progress-text {
+  font-size: 16px;
+  color: #666;
+}
+
+.progress-text span {
+  color: #24A1DE;
+  font-weight: 600;
+}
+
+/* Warning Section */
+.warning-section {
+  padding: 20px;
+  margin: 40px auto;
+  max-width: 800px;
+}
+
+.warning-container {
+  background: linear-gradient(135deg, #E8F4F8 0%, #D0ECF5 100%);
+  border-radius: 16px;
+  padding: 30px;
+  border: 2px solid #24A1DE;
+  text-align: center;
+}
+
+.warning-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.warning-container h3 {
+  font-size: 24px;
+  color: #1A7BA5;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.warning-container p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* CTA Button */
+.cta-button {
+  display: block;
+  width: fit-content;
+  margin: 30px auto;
+  background: linear-gradient(90deg, #24A1DE 0%, #4FC3F7 100%);
+  color: white;
+  padding: 18px 40px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(36, 161, 222, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(36, 161, 222, 0.4);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 70px;
+    left: -100%;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background: #FFF1EB;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 50px;
+    gap: 30px;
+    transition: left 0.3s ease;
+  }
+
+  .nav-menu.active {
+    left: 0;
+  }
+
+  .nav-menu a {
+    font-size: 24px;
+  }
+
+  .burger-menu {
+    display: flex;
+  }
+
+  .burger-menu.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+
+  .burger-menu.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .burger-menu.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+
+  .main-title {
+    font-size: 36px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .threats-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .checklist-container {
+    padding: 20px;
+  }
+
+  .checklist-item {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .progress-container {
+    padding: 20px;
+  }
+
+  .warning-container {
+    padding: 20px;
+  }
+
+  .warning-container h3 {
+    font-size: 20px;
+  }
+
+  .warning-container p {
+    font-size: 14px;
+  }
+
+  .cta-button {
+    width: 90%;
+    text-align: center;
+    font-size: 16px;
+    padding: 15px 30px;
+  }
+}
